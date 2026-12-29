@@ -1,0 +1,18 @@
+language: "en-US"
+reviews:
+  profile: "assertive"
+  request_changes_workflow: true
+  high_level_summary: true
+  poem: false
+  review_status: true
+  collapse_walkthrough: false
+  auto_review:
+    enabled: true
+    drafts: false
+    base_branches:
+      - "main"
+  path_instructions:
+    - path: "**/*"
+      instructions: "Strict review: flag every bug, security flaw, injection risk, and correctness issue. Do not approve code with known vulnerabilities."
+chat:
+  auto_reply: true
